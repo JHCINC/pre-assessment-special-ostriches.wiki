@@ -20,3 +20,7 @@ It should include…
 * The profit goal (in dollars)
 * The minimum sales price
 * The recommended sales price
+
+Suggested Output
+
+![image](https://github.com/JHCINC/pre-assessment-special-ostriches/assets/127059698/0b6a4ca1-7b47-4865-a817-7c1c149d6ff3)
