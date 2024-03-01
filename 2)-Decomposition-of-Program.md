@@ -1,5 +1,3 @@
-2) Decomposition of Program
-
 Getting the input from User
 Calculating from the Inputs
 Output the results in a table
